@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>answer 13</title>
+</head>
+<body>
+
+    ### 13. **Basic Mathematical Operations** <br>
+
+📄 Perform `+`, `-`, `*`, or `/` on two numbers. <br>
+
+🎯 *Math, Switch/Conditionals* <br>
+
+📝 Accept operation as a string and apply it.
+    <script>
+        function basicOp(operation, num1, num2) {
+  let result;
+
+  switch (operation) {
+    case '+':
+      result = num1 + num2;
+      break;
+
+    case '-':
+      result = num1 - num2;
+      break;
+
+    case '*':
+      result = num1 * num2;
+      break;
+
+    case '/':
+      // شرط عشان نتجنب القسمة على صفر
+      result = num2 !== 0 ? num1 / num2 : "Cannot divide by zero";
+      break;
+
+    default:
+      result = "Invalid operation";
+  }
+
+  return result;
+}
+
+
+console.log(basicOp('+', 5, 3));  // 8
+console.log(basicOp('-', 10, 4)); // 6
+console.log(basicOp('*', 7, 6));  // 42
+console.log(basicOp('/', 12, 3)); // 4
+console.log(basicOp('/', 5, 0));  // Cannot divide by zero
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>answer 15</title>
+</head>
+<body>
+    ### 15. **Count by X** <br>
+
+📄 Return the first `n` multiples of `x`.   <br>
+
+🎯 *Loops, Math*  <br>
+
+📝 Example: `countBy(2, 5)` → `[2, 4, 6, 8, 10]`.  <br>
+
+<script>
+    function countBy(x, n) {
+        let result = [];
+        for (let i = 1; i <= n; i++) {
+            result.push(x * i);
+        }
+        return result;
+    }
+</script>
+</body>
+</html>
+

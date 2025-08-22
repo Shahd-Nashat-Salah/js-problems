@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>answer 14</title>
+</head>
+<body>
+    ### 14. **To Square Root or Not** <br>
+
+📄 Replace each number with its square root if it's a perfect square; otherwise square   <br>
+
+🎯 *Math, Conditionals* <br>
+
+📝 Use `Math.sqrt()` and `Number.isInteger()`.
+
+<script>
+    function squareOrSquareRoot(arr) {
+  return arr.map(num => {
+    let sqrt = Math.sqrt(num);
+    if (Number.isInteger(sqrt)) {
+      return sqrt; 
+    } else {
+      return num * num; 
+    }
+  });
+}
+
+console.log(squareOrSquareRoot([4, 3, 9, 7, 2, 16]));
+
+
+</script>
+</body>
+</html>
